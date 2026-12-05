@@ -1,5 +1,14 @@
 # Clip Shelf
 
+<p align="center">
+  <a href="https://github.com/micahstipech/clipshelf/releases/latest/download/ClipShelf-Setup.exe">
+    <img src="https://img.shields.io/badge/Download-Clip%20Shelf%20for%20Windows-ff5a1f?style=for-the-badge&logo=windows&logoColor=white" alt="Download Clip Shelf for Windows" height="48">
+  </a>
+  <br>
+  <sub>Windows 10/11 (64-bit) &middot; installs to Program Files &middot;
+  <a href="https://github.com/micahstipech/clipshelf/releases">all versions</a></sub>
+</p>
+
 A simple, dark-mode Windows app for downloading videos or audio from **YouTube, Instagram
 and TikTok**. It's a friendly window around [yt-dlp](https://github.com/yt-dlp/yt-dlp), so
 you don't have to use the command line.

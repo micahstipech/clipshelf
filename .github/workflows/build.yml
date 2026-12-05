@@ -1,0 +1,20 @@
+name: Build Windows installer
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y msitools gcc-mingw-w64-x86-64 nsis zip
+      - run: ./packaging/build_windows.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ClipShelf-windows
+          path: dist/*
+      - if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
